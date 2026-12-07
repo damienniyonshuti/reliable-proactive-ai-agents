@@ -1,0 +1,17 @@
+# Python bytecode / local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+*.egg-info/
+build/
+dist/
+.coverage
+coverage.xml
+.DS_Store
+
+# Keep intentionally archived synthetic datasets and experiment artifacts.
+# Do not commit credentials or locally generated real/private data.
